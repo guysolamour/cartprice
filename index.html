@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Pricing Card</title>
+
+<style>
+body {
+font-family: Arial, sans-serif;
+background: #f4f4f4;
+}
+
+.pricing {
+width: 300px;
+margin: 40px auto;
+background-color: #fff;
+box-shadow: 0 0 10px #ccc;
+padding: 20px;
+text-align: center;
+border-radius: 8px;
+}
+
+.title {
+font-size: 22px;
+font-weight: bold;
+}
+
+.price {
+font-size: 20px;
+color: green;
+margin: 10px 0;
+}
+
+.features {
+list-style: none;
+padding: 0;
+}
+
+.features li {
+padding: 6px;
+border-bottom: 1px solid #eee;
+}
+
+.btn {
+background: blue;
+color: white;
+padding: 10px 20px;
+border: none;
+margin-top: 15px;
+cursor: pointer;
+border-radius: 4px;
+}
+
+.btn:hover {
+background: darkblue;
+}
+</style>
+</head>
+
+<body>
+
+<div id="app"></div>
+
+<script>
+function Card(title, price, features) {
+const card = document.createElement("div");
+card.className = "pricing";
+
+card.innerHTML = `
+<h2 class="title">${title}</h2>
+<p class="price">${price}</p>
+<ul class="features">
+${features.map(item => `<li>${item}</li>`).join("")}
+</ul>
+<button class="btn">Start Trial</button>
+`;
+
+return card;
+}
+
+// Utilisation du composant
+const app = document.getElementById("app");
+
+app.appendChild(
+Card("Basic Plan", "$9.99 / month", [
+"1 GB Storage",
+"Basic Support",
+"All Core Features"
+])
+);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,1 @@
+Analyse ce composant HTML/CSS, corrige les erreurs de mise en page et de syntaxe, puis refactorise-le en un composant réutilisable avec une fonction JavaScript Card(title, price, features). Assure-toi que le code soit propre, lisible et fonctionnel.
